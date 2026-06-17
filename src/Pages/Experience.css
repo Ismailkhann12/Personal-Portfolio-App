@@ -1,0 +1,40 @@
+.Experince-div{
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 400px;
+}
+
+/* DARK OVERLAY */
+.Experince-div::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* keep text above overlay */
+.Experince-div > *{
+  position: relative;
+}
+.experience-card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.experience-img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.experience-card:hover .experience-img {
+  transform: scale(1.05);
+}

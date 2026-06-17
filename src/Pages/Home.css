@@ -1,0 +1,36 @@
+body {
+  scroll-behavior: smooth;
+}
+.HERO-SECTION{
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* DARK OVERLAY */
+.HERO-SECTION::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* keep text above overlay */
+.HERO-SECTION > *{
+  position: relative;
+}
+.service-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+.CTA-SECTION{
+  background-color: #2d2a26;
+}

@@ -1,0 +1,26 @@
+.Edu-header{
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 400px;
+  
+}
+
+/* DARK OVERLAY */
+.Edu-header::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* keep text above overlay */
+.Edu-header > *{
+  position: relative;
+}
+
+.card-img, .card-img-bottom, .card-img-top {
+    height: 300px !important;
+    width: 100%;
+}

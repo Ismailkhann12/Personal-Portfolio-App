@@ -1,0 +1,98 @@
+import universityImg from "./Universty-img.jpg";
+
+const projects = [
+{
+id: 1,
+title: "Portfolio Website",
+desc: "A modern and responsive personal portfolio website built with React and Bootstrap showcasing my skills, education, and experience.",
+tech: "React, Bootstrap, CSS",
+image: "https://cdn.dribbble.com/userupload/11836429/file/original-50ce4cf8f8a5d8304ffba34a22ed9c65.png?format=webp&resize=400x300&vertical=center",
+github: "#",
+live: "#",
+},
+
+{
+id: 2,
+title: "WsCube Template Website",
+desc: "Designed and developed a responsive front-end website based on the WsCube template using HTML, CSS, and Bootstrap. Implemented a clean, mobile-friendly interface with modern styling and responsive components.",
+tech: "HTML, CSS, Bootstrap",
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0IBm5GZCRaPR-MYd8j1eBsfGg-Xt6bEmG6ptIoIj9AVS8eYhfXaEakhU&s=10",
+github: "https://github.com/Ismailkhann12/WsCube--Template",
+live: "https://reliable-donut-375338.netlify.app/?",
+},
+
+{
+id: 3,
+title: "Transcend Template Website",
+desc: "Built a responsive front-end website using the Transcend template with HTML, CSS, and JavaScript. Focused on clean design, interactive features, and cross-device compatibility for an enhanced user experience.",
+tech: "Html, CSS, JavaScript",
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOMuaYEkPTqf3LG3omZneYrvSiLiNsGTWwTGVgJ5P6S09-DoDkfh2ub9M&s=10",
+github: "https://github.com/Ismailkhann12/Transcend-Web-Templete",
+live: "https://fastidious-marshmallow-719b4c.netlify.app/",
+},
+{
+id: 4,
+title: "Banker Template Website",
+desc: "Developed a modern and fully responsive website based on the Banker template using HTML, CSS, and JavaScript. Focused on clean design, interactive features, and cross-device compatibility for an enhanced user experience.",
+tech: "Html, CSS, JavaScript",
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgeIxtybYLUIUK8EvXv45uEWqKhcGaAV9pBYiJ4zRIMXTnjE_GJtm-_MQ&s=10",
+github: "https://github.com/Ismailkhann12/Banker-Project",
+live: "https://deft-griffin-0605cd.netlify.app/",
+},
+{
+id: 5,
+title: "Tic Tac Toe Game Website",
+desc: "Developed an interactive Tic Tac Toe game using HTML, CSS, and JavaScript. Implemented game logic, player turn management, win/draw detection, and a responsive user interface to provide an engaging and seamless gaming experience across different devices.",
+tech: "Html, CSS, JavaScript",
+image: "https://play-lh.googleusercontent.com/zPxLgj5nvl20ahJV7aFC6S5mD8kii5CEEDj25j1P9CYAfXL9sdDuO-8eES0r4DhJHrU=w240-h480-rw",
+github: "https://github.com/Ismailkhann12/Tic-Tac-Toe-Game",
+live: "https://starlit-semolina-3f0e52.netlify.app/",
+},
+{
+id: 6,
+title: "Mughalz-Design Website",
+desc: "Developed a modern and fully responsive Mughalz-Design website using HTML, CSS, and JavaScript. Created an elegant and visually appealing user interface with smooth interactions, responsive layouts, and optimized performance to deliver a seamless user experience across all devices.",
+tech: "Html, CSS, Bootstrap, JavaScript",
+image: "https://thimpress.com/wp-content/uploads/2020/10/the-best-10-frontend-web-development-tools.jpg",
+github: "https://github.com/Ismailkhann12/Mughalz-Design-Website",
+live: "https://cheerful-entremet-89e12e.netlify.app/",
+},
+{
+id: 7,
+title: "Professional CV Generator Website",
+desc: "Built a responsive CV Generator website using HTML, CSS, and JavaScript with AI assistance, focusing on clean UI design, smooth functionality, and cross-device compatibility.",
+tech: "Html, CSS, Bootstrap, JavaScript",
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV-Nt91-yLO8u6QAvBBX2t43hBJL3DNhKv4MF83M2hSZHa_o1yfnsB_3zI&s=10",
+github: "https://github.com/Ismailkhann12/Professional-CV-Generator-Website",
+live: "https://majestic-pithivier-ef36b5.netlify.app/",
+},
+{
+id: 8,
+title: "Orbit Template Website",
+desc: "Built a responsive Orbit Template website using HTML, CSS, JavaScript, and Bootstrap, featuring a clean UI, mobile-friendly layout, and smooth user experience.",
+tech: "WordPress, Elementor, Contact Form 7, Custom CSS",
+image: "https://bootstrapmade.com/content/templatefiles/Stratify/Stratify-bootstrap-website-template.webp",
+github: "https://github.com/Ismailkhann12/Orbit-Template-Website",
+live: "https://serene-torrone-44ac82.netlify.app/",
+},
+{
+id: 9,
+title: "American-Horizon-University WordPress Website",
+desc: "Built a responsive American Horizon University website using WordPress, Elementor, Contact Form 7, and Custom CSS. Focused on creating custom layouts, interactive forms, and a user-friendly experience optimized for all screen sizes.",
+tech: "WordPress, Elementor, Contact Form 7, Custom CSS",
+image: universityImg,
+github: "#",
+live: "https://dev.1clickwebs.com/projects/american-horizon-university/",
+},
+{
+id: 10,
+title: "MomentumOptima WordPress Website",
+desc: "Built a responsive MomentumOptima website using WordPress, Elementor, Contact Form 7, and Custom CSS. Focused on creating custom layouts, interactive forms, and a user-friendly experience optimized for all screen sizes.",
+tech: "WordPress, Elementor, Contact Form 7, Custom CSS",
+image: "https://cdn.pixabay.com/photo/2014/12/28/13/20/wordpress-581849_1280.jpg",
+github: "#",
+live: "https://momentumoptima.com/",
+},
+];
+
+export default projects;
